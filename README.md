@@ -14,3 +14,11 @@ Sistema para gestionar rutinas de entrenamiento y registrar el progreso de los u
 | Aplicación móvil | [`GymApp_Movil`](GymApp_Movil) | Kotlin, Android, Room, Navigation |
 | Sistemas informáticos | [`sistemas-informaticos`](RETO1%20GYM_APP/sistemas-informaticos) | Usuarios, permisos y recursos compartidos |
 | Gestión empresarial | [`sistemas-de-gestion-empresarial`](RETO1%20GYM_APP/sistemas-de-gestion-empresarial) | Análisis de datos e informe |
+
+## 📸 Capturas
+
+**Aplicación web (Angular)**
+
+| Listado de rutinas con filtros por nivel | Detalle de una rutina con sus ejercicios |
+|---|---|
+| ![Listado de rutinas de GymApp](capturas/gymapp-web-rutinas.jpg) | ![Detalle de una rutina de GymApp](capturas/gymapp-web-detalle.jpg) |
